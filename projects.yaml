@@ -1741,6 +1741,7 @@ projects:
       - web
       - utility
       - mobile-friendly
+      - multiplayer
     pageLink: https://quasarbright.github.io/sketches/chips/
     sourceLink: https://github.com/quasarbright/sketches/tree/master/chips
     thumbnailLink: admin://chips.png
@@ -1752,6 +1753,7 @@ projects:
     tags:
       - web
       - game
+      - multiplayer
     pageLink: https://quasarbright.github.io/card-table/
     sourceLink: https://github.com/quasarbright/card-table
     thumbnailLink: admin://card-table.png
@@ -1792,4 +1794,17 @@ projects:
     pageLink: https://quasarbright.github.io/sketches/perspectivent/
     sourceLink: https://github.com/quasarbright/sketches/tree/master/perspectivent
     thumbnailLink: admin://perspectivent.png
+    featured: false
+  - id: onuw
+    title: One Night Ultimate Werewolf
+    description: The one-night werewolf social deception game, played online. No moderator needed
+    creationDate: "2026-11-29"
+    tags:
+      - web
+      - game
+      - mobile-friendly
+      - multiplayer
+    pageLink: https://quasarbright.github.io/sketches/onuw/
+    sourceLink: https://github.com/quasarbright/sketches/tree/master/onuw
+    thumbnailLink: admin://onuw.png
     featured: false
