@@ -1808,3 +1808,15 @@ projects:
     sourceLink: https://github.com/quasarbright/sketches/tree/master/onuw
     thumbnailLink: admin://onuw.png
     featured: false
+  - id: snake-3d
+    title: 3D Snake
+    description: Snake in first person
+    creationDate: "2026-12-22"
+    tags:
+      - web
+      - game
+      - mobile-friendly
+    pageLink: https://quasarbright.github.io/sketches/snake-3d/
+    sourceLink: https://github.com/quasarbright/sketches/tree/master/snake-3d
+    thumbnailLink: admin://snake-3d.png
+    featured: false
