@@ -1820,3 +1820,16 @@ projects:
     sourceLink: https://github.com/quasarbright/sketches/tree/master/snake-3d
     thumbnailLink: admin://snake-3d.png
     featured: false
+  - id: jotunheim-offensive
+    title: Jotunheim Offensive
+    description: Swing through a snowy Viking town on a grappling hook and cut down ice giants (unfinished)
+    creationDate: "2026-12-25"
+    tags:
+      - web
+      - game
+      - mobile-friendly
+      - unfinished
+    pageLink: https://quasarbright.github.io/jotunheim-offensive/
+    sourceLink: https://github.com/quasarbright/jotunheim-offensive
+    thumbnailLink: admin://jotunheim-offensive.png
+    featured: true
