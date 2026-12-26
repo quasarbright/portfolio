@@ -1833,3 +1833,16 @@ projects:
     sourceLink: https://github.com/quasarbright/jotunheim-offensive
     thumbnailLink: admin://jotunheim-offensive.png
     featured: true
+  - id: time-combinator
+    title: Time Combinator (Unfinished)
+    description: A puzzle game where you team up with your younger selves
+    creationDate: "2026-12-25"
+    tags:
+      - web
+      - game
+      - mobile-friendly
+      - unfinished
+    pageLink: https://quasarbright.github.io/sketches/time-combinator/
+    sourceLink: https://github.com/quasarbright/sketches/tree/master/time-combinator
+    thumbnailLink: admin://time-combinator.png
+    featured: false
