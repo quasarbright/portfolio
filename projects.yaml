@@ -1845,4 +1845,4 @@ projects:
     pageLink: https://quasarbright.github.io/sketches/time-combinator/
     sourceLink: https://github.com/quasarbright/sketches/tree/master/time-combinator
     thumbnailLink: admin://time-combinator.png
-    featured: false
+    featured: true
