@@ -1821,8 +1821,8 @@ projects:
     thumbnailLink: admin://snake-3d.png
     featured: false
   - id: jotunheim-offensive
-    title: Midgard Offensive
-    description: Swing through a snowy Viking town on a grappling hook and cut down ice giants (unfinished)
+    title: Midgard Offensive (unfinished)
+    description: Swing through a snowy Viking town on a grappling hook and cut down ice giants
     creationDate: "2026-12-25"
     tags:
       - web
