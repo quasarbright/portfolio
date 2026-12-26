@@ -1835,7 +1835,7 @@ projects:
     featured: true
   - id: time-combinator
     title: Time Combinator (Unfinished)
-    description: A puzzle game where you team up with your younger selves
+    description: A time travel puzzle game
     creationDate: "2026-12-25"
     tags:
       - web
