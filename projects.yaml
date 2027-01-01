@@ -1829,8 +1829,8 @@ projects:
       - game
       - mobile-friendly
       - unfinished
-    pageLink: https://quasarbright.github.io/jotunheim-offensive/
-    sourceLink: https://github.com/quasarbright/jotunheim-offensive
+    pageLink: https://quasarbright.github.io/midgard-offensive/
+    sourceLink: https://github.com/quasarbright/midgard-offensive
     thumbnailLink: admin://jotunheim-offensive.png
     featured: true
   - id: time-combinator
